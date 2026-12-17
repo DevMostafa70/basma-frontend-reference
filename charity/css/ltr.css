@@ -1,0 +1,6 @@
+.navbar-menu li.has-dropdown:after{
+    right: 2px;
+}
+.socialmedia {
+        float: left !important;
+}
