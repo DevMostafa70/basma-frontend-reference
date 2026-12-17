@@ -1,0 +1,19 @@
+{
+  "primary_ar": 29,
+  "primary_en": 29,
+  "original_details": 14,
+  "reference_rendered_details": 12,
+  "html_count": 84,
+  "static_pass": 84,
+  "http_pass": 84,
+  "broken_html_refs": [],
+  "broken_css_refs": [],
+  "http_errors": [],
+  "post_guard": "Pass: 405",
+  "visual_tested": 0,
+  "browser_interactions_tested": 0,
+  "uncaptured_link_occurrences": 731,
+  "external_link_occurrences": 762,
+  "local_images_occurrences": 802,
+  "mojibake_pages": 0
+}

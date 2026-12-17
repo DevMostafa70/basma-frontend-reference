@@ -1,0 +1,43 @@
+.navbar-header{
+    float: right;
+}
+.navbar-right {
+    float: left!important;
+}
+.navbar-nav>li {
+    float: right;
+}
+.navbar-menu li.has-dropdown:after {
+
+    left: 0px;
+
+}
+.title::after {
+    content: " ";
+    border-bottom: 4px solid #253f8e;
+    padding-bottom: 1px;
+    position: absolute;
+    width: 53px;
+    right: 0;
+}
+.navbar-default {
+    background-color: #fff;
+    border-color: #fff;
+}
+.navbar {
+
+    margin-bottom: 0px;
+}
+.navbar-brand {
+    margin-left: 25px;
+}
+p {
+    text-align: justify;
+}
+#footer p {
+
+    font-size: 14px;
+}
+.footer-logo {
+    margin-bottom: 0px;
+}

@@ -1,0 +1,29 @@
+
+/* Read-only preservation fixes layered over the public BASMA styles. */
+.basma-reference-banner,.basma-recovery-warning{background:#fff2bd;color:#252525;text-align:center;padding:7px 15px;font:14px Arial,sans-serif;position:relative;z-index:10}
+.basma-recovery-warning{background:#e9f4ff}
+.basma-form-notice{padding:8px;border:1px solid #bd9a27;background:#fff5cf;color:#242424}
+form[data-read-only] button[type=submit],form[data-read-only] input[type=submit]{opacity:.55;cursor:not-allowed}
+.basma-carousel{position:relative;overflow:hidden}
+.basma-carousel>[hidden]{display:none!important}
+.basma-carousel>.home-item{display:block;min-height:440px}
+.basma-carousel-controls{display:flex;justify-content:center;gap:12px;margin:8px 0 20px;direction:ltr}
+.basma-carousel-controls button{font:700 30px Arial,sans-serif;background:#ed7525;color:white;border:0;border-radius:4px;min-width:44px;min-height:44px;cursor:pointer}
+.basma-carousel-controls button:focus-visible,.navbar-toggle-btn:focus-visible,a:focus-visible{outline:3px solid #14739f;outline-offset:3px}
+.basma-partners>div{margin:auto;max-width:210px}
+.basma-partners img{max-width:100%;height:auto}
+.basma-lightbox{max-width:min(92vw,1100px);max-height:90vh;border:0;background:#111;color:#fff;padding:35px 50px;position:fixed}
+.basma-lightbox::backdrop{background:rgba(0,0,0,.88)}
+.basma-lightbox img{max-width:75vw;max-height:76vh;object-fit:contain}
+.basma-lightbox button{border:0;color:#fff;background:transparent;font-size:32px;cursor:pointer;padding:8px}
+.basma-lightbox [data-close]{position:absolute;right:5px;top:0}
+.navbar-menu li.has-dropdown>ul{z-index:1000}
+@media(max-width:767px){
+  .navbar-menu:not(.basma-menu-open){display:none!important}
+  .navbar-menu.basma-menu-open{display:block!important;width:100%}
+  .navbar-menu li.has-dropdown>ul:not(.basma-submenu-open){display:none!important}
+  .navbar-menu li.has-dropdown>ul.basma-submenu-open{display:block!important;position:static!important}
+  img{max-width:100%;height:auto}
+  #wrapper{max-width:100%;overflow-x:clip}
+  .basma-carousel>.home-item{min-height:300px}
+}
